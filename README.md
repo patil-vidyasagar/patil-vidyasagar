@@ -66,22 +66,24 @@ Welcome to **Vidyasagar Patil's GitHub Profile**
 - 🟦 **AWS Certified Developer – Associate**
 - 🔴 **Oracle Cloud Infrastructure 2025 Certified DevOps Professional**
 - 🟣 **GitHub Copilot Certified (Microsoft)**
-
+- 🟪 **Claude Certified Architect – Foundations (Anthropic)**
+- 🟪 **Claude Certified Associate – Foundations (Anthropic)**
+- 🟩 **Foundations of ITIL 4 for Service Management (Alison)**
 ---
 
 ## 🔥 Featured Projects  
 
-- **🛡️ Secure Dockerized Flask Application**  
-  Docker, Nginx Reverse Proxy, AWS EC2  
+- **🚀 TaskPilot — Kubernetes DevOps Demo Platform**
+Kubernetes, Docker, Ansible, Flask, PostgreSQL, Nginx, HPA
 
-- **⚙️ Jenkins CI/CD Pipeline with Ansible**  
-  End-to-end automated deployment to staging and production  
+- **⚙️ Automated NiFi Server Patching & Validation**
+Ansible, Linux, RHEL, Rolling Patching, Service Validation, Automated Reporting
 
-- **☁️ Infrastructure as Code (IaC)**  
-  Fully automated AWS environment using Terraform  
+- **📊 ServiceNow Daily SLA Reporting Automation**
+Python, Ansible, ServiceNow, Linux, Cron, Automated Reporting
 
-- **📊 Kubernetes Observability Stack**  
-  Prometheus, Grafana, Alertmanager on Amazon EKS  
+- **🔄 Puppet to Chef Configuration Management Migration**
+Puppet, Chef, Linux, Ruby, Git, Jenkins
 
 ---
 
