@@ -73,17 +73,17 @@ Welcome to **Vidyasagar Patil's GitHub Profile**
 
 ## 🔥 Featured Projects  
 
-- **🚀 TaskPilot — Kubernetes DevOps Demo Platform**
--Kubernetes, Docker, Ansible, Flask, PostgreSQL, Nginx, HPA
+- **🚀 TaskPilot — Kubernetes DevOps Demo Platform**  
+Kubernetes, Docker, Ansible, Flask, PostgreSQL, Nginx, HPA
 
-- **⚙️ Automated NiFi Server Patching & Validation**
--Ansible, Linux, RHEL, Rolling Patching, Service Validation, Automated Reporting
+- **⚙️ Automated NiFi Server Patching & Validation**  
+Ansible, Linux, RHEL, Rolling Patching, Service Validation, Automated Reporting
 
-- **📊 ServiceNow Daily SLA Reporting Automation**
--Python, Ansible, ServiceNow, Linux, Cron, Automated Reporting
+- **📊 ServiceNow Daily SLA Reporting Automation**  
+Python, Ansible, ServiceNow, Linux, Cron, Automated Reporting
 
-- **🔄 Puppet to Chef Configuration Management Migration**
--Puppet, Chef, Linux, Ruby, Git, Jenkins
+- **🔄 Puppet to Chef Configuration Management Migration**  
+Puppet, Chef, Linux, Ruby, Git, Jenkins
 
 ---
 
